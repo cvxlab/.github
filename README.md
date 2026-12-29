@@ -1,2 +1,0 @@
-# .github
-Basic organization information
