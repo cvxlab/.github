@@ -17,9 +17,9 @@ For databases and applications, use the repository map in Section 3 and consult 
 | Repository or naming pattern | Purpose |
 | --- | --- |
 | [`cvxlab`](https://github.com/cvxlab/cvxlab) | Reusable framework for defining and solving mathematical models. |
+| `template_*` | Starting structures and documentation templates for new databases or modelling projects. |
 | `data_*` | Research databases, source documentation, data transformations and model-ready exports. |
 | `model_*` | Model formulations, configurations and research applications. |
-| `*_template` | Starting structures and documentation templates for new databases or modelling projects. |
 | `cvxlab-resources` | Supporting material for teaching, presentations, tutorials and development. |
 
 # 4. Research and availability
